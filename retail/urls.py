@@ -7,6 +7,6 @@ router = DefaultRouter()
 router.register(r"nodes", TradeParticipantViewSet)
 
 urlpatterns = [
-    path("", home, name="home"),  # Главная страница
+    path("", home, name="home"),
     path("api/", include(router.urls)),
 ]
